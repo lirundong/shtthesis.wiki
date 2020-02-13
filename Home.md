@@ -3,7 +3,7 @@
 ## FAQ
 1. 关于`sht-thesis`新增的字体配置
 
-   由于[`ctex`](http://mirrors.ctan.org/language/chinese/ctex/ctex.pdf)宏包默认在不同系统及 TeX 引擎下使用不同字库，同一项目在 Windows、MacOS 和 Linux 下生成的 PDF 文档字形会有些许不同，并有可能出现[字符无法拷贝等 bug](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE)。`sht-thesis`增加了`fontset=noto`选项，确保全平台字形一致。具体地，主要字体替换为：
+   由于[`ctex`](http://mirrors.ctan.org/language/chinese/ctex/ctex.pdf)宏包默认在不同系统及 TeX 引擎下使用不同字库，同一项目在 Windows、MacOS 和 Linux 下生成的 PDF 文档字形会有些许不同，并有可能出现[字符无法拷贝等 bug](https://github.com/mohuangrui/ucasthesis/wiki/%E5%AD%97%E4%BD%93%E9%85%8D%E7%BD%AE)。`sht-thesis`增加了`fontset=source`选项，确保全平台字形一致。具体地，主要字体替换为：
    - [思源宋体](https://github.com/adobe-fonts/source-han-serif/tree/release)（中文衬线字体）
    - [思源黑体](https://github.com/adobe-fonts/source-han-sans/tree/release)（中文无衬线字体）
    - 华文楷体简体（中文斜体\&粗斜体）
